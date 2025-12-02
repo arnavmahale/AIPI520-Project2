@@ -1,0 +1,30 @@
+{
+  "logistic_regression": {
+    "best_val_auc": 0.759671052631579,
+    "best_params": {
+      "clf__C": 10.0,
+      "clf__penalty": "l2",
+      "clf__solver": "lbfgs"
+    }
+  },
+  "random_forest": {
+    "best_val_auc": 0.900328947368421,
+    "best_params": {
+      "clf__n_estimators": 100,
+      "clf__max_depth": 10,
+      "clf__min_samples_split": 2
+    }
+  },
+  "final": {
+    "best_model": "random_forest",
+    "best_params": {
+      "clf__n_estimators": 100,
+      "clf__max_depth": 10,
+      "clf__min_samples_split": 2
+    },
+    "val_auc": 0.900328947368421,
+    "test_accuracy": 0.7642045454545454,
+    "test_f1": 0.7960687960687961,
+    "test_roc_auc": 0.8399506578947368
+  }
+}
